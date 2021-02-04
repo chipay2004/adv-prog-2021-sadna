@@ -1,0 +1,4 @@
+﻿  parser.cpp
+C:\Users\yanir\Desktop\Sadna\Sadna\parser.cpp(16,1): warning C4297: 'Parser::parseString': function assumed not to throw an exception but does
+C:\Users\yanir\Desktop\Sadna\Sadna\parser.cpp(16,1): message : __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  Sadna.vcxproj -> C:\Users\yanir\Desktop\Sadna\x64\Debug\Sadna.exe
